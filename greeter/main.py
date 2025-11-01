@@ -1,5 +1,5 @@
 def main():
-    print("Hello, Deema! Poetry is working 🎉")
+    print("Hello, Deema! This is an updated greeting with CI/CD automation 🎉")
 
 
 if __name__ == "__main__":
